@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Simulador de Crédito Imobiliário — NCX Digital</title>
+<meta name="description" content="Simule seu financiamento imobiliário ou crédito com garantia de imóvel com todos os bancos e consiga a melhor proposta. NCX Digital." />
+<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Simulador de Crédito Imobiliário — NCX Digital" />
+<meta property="og:description" content="Simule seu financiamento ou crédito com garantia de imóvel em minutos, com todos os bancos." />
+<meta property="og:url" content="https://imobi.ncxconnect.com.br/" />
+<meta property="og:image" content="https://imobi.ncxconnect.com.br/favicon.png" />
+<style>
+  html, body { margin:0; padding:0; height:100%; background:#0a1120; }
+  #sim { position:fixed; inset:0; width:100%; height:100%; border:0; display:block; }
+  #veil { position:fixed; inset:0; background:#0a1120; display:flex; align-items:center; justify-content:center; z-index:10; transition:opacity .5s ease; }
+  #veil img { width:72px; height:72px; opacity:.9; }
+  #veil.hide { opacity:0; pointer-events:none; }
+</style>
+</head>
+<body>
+<div id="veil"><img src="/favicon.png" alt="NCX Digital" /></div>
+<iframe id="sim" src="https://simular.credihome.com.br/ncxdigital" title="Simulador de Crédito Imobiliário — NCX Digital" onload="document.getElementById('veil').classList.add('hide')"></iframe>
+</body>
+</html>
